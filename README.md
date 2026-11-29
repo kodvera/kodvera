@@ -1,4 +1,4 @@
-<img src="logo.png" width="96" alt="Kodvera logo" />
+<img src="banner.png" width="100%" alt="Kodvera — Software Developer, Python and JavaScript" />
 
 ## Hi, this is Kodvera 👋
 
