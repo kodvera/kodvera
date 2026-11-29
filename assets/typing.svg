@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="50" viewBox="0 0 900 50"><style>text{font:600 24px Consolas,Menlo,monospace;fill:#3b9fe8}.k{fill:#8B5CF6}
+@keyframes t0{0%,0.00%{width:0}13.33%,31.67%{width:666px}31.75%,100%{width:0}}
+@keyframes c0{0%,0.00%{transform:translateX(0);opacity:0}0.08%{opacity:1}13.33%,31.67%{transform:translateX(666px);opacity:1}31.75%,100%{opacity:0}}
+#r0{width:0;animation:t0 12s linear infinite}#k0{opacity:0;animation:c0 12s linear infinite}
+@keyframes t1{0%,33.33%{width:0}46.67%,65.00%{width:652px}65.08%,100%{width:0}}
+@keyframes c1{0%,33.33%{transform:translateX(0);opacity:0}33.42%{opacity:1}46.67%,65.00%{transform:translateX(652px);opacity:1}65.08%,100%{opacity:0}}
+#r1{width:0;animation:t1 12s linear infinite}#k1{opacity:0;animation:c1 12s linear infinite}
+@keyframes t2{0%,66.67%{width:0}80.00%,98.33%{width:479px}98.42%,100%{width:0}}
+@keyframes c2{0%,66.67%{transform:translateX(0);opacity:0}66.75%{opacity:1}80.00%,98.33%{transform:translateX(479px);opacity:1}98.42%,100%{opacity:0}}
+#r2{width:0;animation:t2 12s linear infinite}#k2{opacity:0;animation:c2 12s linear infinite}
+@media (prefers-reduced-motion:reduce){[id^=r],[id^=k]{animation:none}#r0{width:100%}}</style>
+<clipPath id="p0"><rect id="r0" x="119" y="0" height="50"/></clipPath><text x="119" y="33" textLength="662" lengthAdjust="spacingAndGlyphs" clip-path="url(#p0)">Building desktop apps with Python &amp; JavaScript</text><rect id="k0" class="k" x="121" y="12" width="3" height="27"/>
+<clipPath id="p1"><rect id="r1" x="126" y="0" height="50"/></clipPath><text x="126" y="33" textLength="648" lengthAdjust="spacingAndGlyphs" clip-path="url(#p1)">Making free, open-source educational software</text><rect id="k1" class="k" x="128" y="12" width="3" height="27"/>
+<clipPath id="p2"><rect id="r2" x="212.5" y="0" height="50"/></clipPath><text x="212.5" y="33" textLength="475" lengthAdjust="spacingAndGlyphs" clip-path="url(#p2)">Always learning. Always shipping.</text><rect id="k2" class="k" x="214.5" y="12" width="3" height="27"/>
+</svg>
