@@ -1,4 +1,6 @@
-## Hi, I'm rikemade 👋
+<img src="logo.png" width="96" alt="Kodvera logo" />
+
+## Hi, this is Kodvera 👋
 
 Software developer building desktop applications, developer tools and open-source projects.
 
@@ -21,4 +23,4 @@ Masaüstü uygulamaları, geliştirici araçları ve açık kaynak projeler geli
 
 ### 📌 Projects
 
-See the pinned repositories below, or browse [all repositories](https://github.com/rikemade?tab=repositories).
+See the pinned repositories below, or browse [all repositories](https://github.com/kodvera?tab=repositories).
