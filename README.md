@@ -1,23 +1,24 @@
 ## Hi, I'm rikemade 👋
 
-Python & JavaScript developer focused on educational software.
+Software developer building desktop applications, developer tools and open-source projects.
 
-- 🐍 Building **[PyQuest](https://github.com/rikemade/pyquest)**: a desktop app that teaches Python from zero to professional level, in Turkish
-- 🧰 Working with Python, JavaScript, Electron and Pyodide
-- 💬 Feedback and ideas are welcome via [PyQuest issues](https://github.com/rikemade/pyquest/issues)
-
----
+- 💻 Mainly working with **Python** and **JavaScript**
+- 🧩 Interested in desktop apps, automation and educational software
+- 🌱 Always learning and shipping new projects
+- 💬 Feedback, issues and contributions are welcome on any of my repositories
 
 ### 🇹🇷 Merhaba!
 
-Eğitim yazılımları geliştiren bir Python ve JavaScript geliştiricisiyim. Şu an **[PyQuest](https://github.com/rikemade/pyquest)** üzerinde çalışıyorum: Python'u sıfırdan profesyonel seviyeye Türkçe öğreten, kurulum gerektirmeyen bir masaüstü uygulaması.
+Masaüstü uygulamaları, geliştirici araçları ve açık kaynak projeler geliştiriyorum. Projelerim ve programlarım bu profilde yer alıyor; geri bildirim ve katkılara açığım.
 
-### Featured project
-
-| Project | Description |
-|---|---|
-| [**PyQuest**](https://github.com/rikemade/pyquest) | 122 Python lessons in 19 chapters, built-in Python (no install), Turkish & English. [Download for Windows](https://github.com/rikemade/pyquest/releases/latest) |
+### 🛠️ Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+### 📌 Projects
+
+See the pinned repositories below, or browse [all repositories](https://github.com/rikemade?tab=repositories).
